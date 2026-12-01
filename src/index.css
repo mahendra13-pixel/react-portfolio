@@ -199,3 +199,34 @@ body {
   background: var(--green);
   color: #fff;
 }
+
+
+/* Bigger certificate popup on desktop and laptop only */
+@media (min-width: 992px) {
+  .popup {
+    width: min(580px, calc(100vw - 48px));
+    top: 84px;
+    right: 28px;
+    padding: 1.2rem;
+  }
+
+  .popup-img {
+    height: 320px;
+    object-fit: contain;     /* shows the full certificate, not a cropped part */
+    background: #f3f3f3;
+    margin-bottom: 0.9rem;
+  }
+
+  .popup strong {
+    font-size: 1.2rem;
+  }
+
+  .popup .small {
+    font-size: 1rem;
+  }
+
+  .popup-close {
+    font-size: 1.2rem;
+    padding: 6px 8px;
+  }
+}
