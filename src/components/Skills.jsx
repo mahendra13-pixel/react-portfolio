@@ -7,7 +7,7 @@ function Skills() {
         <div className="row g-3 justify-content-center">
           <div className="col-md-5">
             <div className="card h-100 p-3">
-              <h5 className="fw-bold mb-3">it sUPPORT</h5>
+              <h5 className="fw-bold mb-3">IT SUPPORT</h5>
               <div className="d-flex flex-wrap justify-content-center gap-2">
                 <span className="badge text-bg-success fs-6">IT Support</span>
                 <span className="badge text-bg-success fs-6">Troubleshooting</span>

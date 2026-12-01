@@ -68,20 +68,20 @@ function Experience() {
             </div>
           </div>
           <div className="col-12">
-          <div className="card p-3">
-            <small className="text-success fw-bold">Nov 28, 2026</small>
-            <h5 className="fw-bold mt-1">React Developer Skills</h5>
-            <p className="text-muted mb-1">Simplilearn SkillUP</p>
-            <p className="mb-1">
-              Completed three ReactJS courses and earned a certificate for each:
-            </p>
-            <ul className="mb-0">
-              <li>ReactJS for Beginners (Code: 11092488)</li>
-              <li>Getting Started with ReactJS Components (Code: 11092699)</li>
-              <li>ReactJS Projects For Beginners (Code: 11092887)</li>
-            </ul>
+            <div className="card p-3">
+              <small className="text-success fw-bold">Nov 30 – Dec 1, 2026</small>
+              <h5 className="fw-bold mt-1">Computer &amp; IT Fundamentals</h5>
+              <p className="text-muted mb-1">Simplilearn SkillUP</p>
+              <p className="mb-1">
+                Completed three online courses and earned a certificate for each:
+              </p>
+              <ul className="mb-0">
+                <li>Introduction to Computer Fundamentals (Code: 11104098)</li>
+                <li>Introduction to MS Excel (Code: 11104700)</li>
+                <li>Introduction to Computer Networking (Code: 11102325)</li>
+              </ul>
+            </div>
           </div>
-        </div>
         </div>
       </div>
     </section>

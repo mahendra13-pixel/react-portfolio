@@ -58,16 +58,6 @@ function Home() {
           </p>
 
           <div className="d-flex flex-wrap justify-content-center gap-3">
-            <a href="#projects" className="btn btn-hero">Projects</a>
-            <a href="#about" className="btn btn-hero">About Me</a>
-            <a
-              href="https://github.com/mahendra13-pixel"
-              target="_blank"
-              rel="noreferrer"
-              className="btn btn-hero"
-            >
-              <FaGithub className="me-1" /> GitHub
-            </a>
             <a
               href="https://mahendrastore.onrender.com/link_store/?view=36&category=8&_t=1796035633645"
               target="_blank"
@@ -75,6 +65,22 @@ function Home() {
               className="btn btn-hero"
             >
               <FaFileAlt className="me-1" /> VIEW MY CV
+            </a>
+            <a
+              href="https://mahendrastore.onrender.com/link_store/?category=6&_t=1796041101877"
+              target="_blank"
+              rel="noreferrer"
+              className="btn btn-hero"
+            >
+              <FaFileAlt className="me-1" /> VIEW MY WORKS
+            </a>
+            <a
+              href="https://mahendrastore.onrender.com/link_store/?category=9&_t=1796100011022"
+              target="_blank"
+              rel="noreferrer"
+              className="btn btn-hero"
+            >
+              <FaFileAlt className="me-1" /> VIEW MY EXPERIENCE CERTIFICATE
             </a>
           </div>
         </div>

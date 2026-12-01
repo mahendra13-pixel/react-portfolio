@@ -4,11 +4,14 @@ import { FaTimes } from "react-icons/fa";
 import grandeCert from "../images/certificates/grande-hospital.jpg";
 import csitCert from "../images/certificates/bsc-csit.jpg";
 import samayaCert from "../images/certificates/samaya-sutra.jpg";
+import grandeeCert from "../images/certificates/grandee.jpg";
+import samaya2Cert from "../images/certificates/samaya.jpg";
+import bscCert from "../images/certificates/bsc.jpg";
+import cCert from "../images/certificates/c.jpg";
+import eCert from "../images/certificates/e.jpg";
+import nCert from "../images/certificates/n.jpg";
 import sipalayaCert from "../images/certificates/sipalaya-django.jpg";
 import digitalCert from "../images/certificates/digital-pathshala.jpg";
-import reactBeginnersCert from "../images/certificates/react-beginners.png";
-import reactComponentsCert from "../images/certificates/react-components.png";
-import reactProjectsCert from "../images/certificates/react-projects.png";
 
 const certificates = [
   {
@@ -29,6 +32,51 @@ const certificates = [
     description: "Samaya Sutra Media — October 28 to November 28, 2026.",
   },
   {
+      image: grandeeCert,
+      title: "IT OFFICER-ASSISTANT",
+      description: "Grande International Hospital (IT Department) — April 4, 2026 to October 25, 2026.",
+    },
+    {
+    image: samaya2Cert,
+    title: "IT Related Work (Precontractual)",
+    description: "Samaya Sutra Media — October 28 to November 28, 2026.",
+  },
+  {
+    image: bscCert,
+    title: "B.Sc. CSIT Graduate",
+    description:
+      "Far Western University, Faculty of Science & Technology (2021 – 2025).",
+  },
+  {
+  image: cCert,
+  title: "Introduction to Computer Fundamentals",
+  description:
+    "Simplilearn SkillUP — Online course completed on November 30, 2026. Cert. Code: 11104098.",
+},
+  {
+    image: eCert,
+    title: "Introduction to MS Excel",
+    description:
+      "Simplilearn SkillUP (Powered by Microsoft) — Online course completed on December 1, 2026. Cert. Code: 11104700.",
+  },
+  {
+    image: nCert,
+    title: "Introduction to Computer Networking",
+    description:
+      "Simplilearn SkillUP — Online course completed on November 30, 2026. Cert. Code: 11102325.",
+  },
+  {
+      image: grandeeCert,
+      title: "IT OFFICER-ASSISTANT",
+      description: "Grande International Hospital (IT Department) — April 4, 2026 to October 25, 2026.",
+    },
+    {
+    image: eCert,
+    title: "B.Sc. CSIT Graduate",
+    description:
+      "Far Western University, Faculty of Science & Technology (2021 – 2025).",
+  },
+  {
     image: sipalayaCert,
     title: "Python with Django Certificate",
     description:
@@ -39,24 +87,6 @@ const certificates = [
     title: "Python with Django Internship",
     description:
       "Digital Pathshala, Itahari — Completed internship from April 2, 2025 to July 2, 2025.",
-  },
-  {
-    image: reactBeginnersCert,
-    title: "ReactJS for Beginners",
-    description:
-      "Simplilearn SkillUP Certificate — Completed on November 28, 2026 (Code: 11092488).",
-  },
-  {
-    image: reactComponentsCert,
-    title: "Getting Started with ReactJS Components",
-    description:
-      "Simplilearn SkillUP Certificate — Completed on November 28, 2026 (Code: 11092699).",
-  },
-  {
-    image: reactProjectsCert,
-    title: "ReactJS Projects For Beginners",
-    description:
-      "Simplilearn SkillUP Certificate — Completed on November 28, 2026 (Code: 11092887).",
   },
 ];
 
