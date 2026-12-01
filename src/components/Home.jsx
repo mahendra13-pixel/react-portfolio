@@ -54,7 +54,7 @@ function Home() {
             <strong>Hello, I'm Mahendra Kunwar.</strong> I'm a IT Officer-Assitant and computer support Technician 
           </h1>
           <p className="lead mb-4">
-            I build responsive websites using React and Django.
+            I am a well experienced in IT support works and had a experience in it.
           </p>
 
           <div className="d-flex flex-wrap justify-content-center gap-3">
