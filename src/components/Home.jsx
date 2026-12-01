@@ -51,7 +51,7 @@ function Home() {
 
         <div className="container position-relative" style={{ zIndex: 1 }}>
           <h1 className="display-6 text-uppercase mb-3">
-            <strong>Hello, I'm Mahendra Kunwar.</strong> I'm a IT Officer-Assitant and computer support Technician 
+            <strong>Hello, I'm Mahendra Kunwar.</strong> I'm a IT Officer-Assitant and IT support Technician 
           </h1>
           <p className="lead mb-4">
             I am a well experienced in IT support works and had a experience in it.
