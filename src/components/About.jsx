@@ -29,10 +29,10 @@ function About() {
               rel="noreferrer"
               className="btn btn-hero"
             >
-              mtimekookie@gmail.com
+              GMAIL
             </a>
             <a href="tel:+9779742386629" className="btn btn-hero d-md-none">
-              <FaPhoneAlt className="me-1" /> Call 9742386629
+              <FaPhoneAlt className="me-1" /> Call
             </a>
 
             {/* WhatsApp: same number, all devices */}
@@ -43,6 +43,14 @@ function About() {
               className="btn btn-hero"
             >
               <FaWhatsapp className="me-1" /> WhatsApp
+            </a>
+            <a
+              href="https://mahendrastore.onrender.com/ai/developer/?_t=1796112250177"
+              target="_blank"
+              rel="noreferrer"
+              className="btn btn-hero"
+            >
+              <FaWhatsapp className="me-1" /> MORE-INFO
             </a>
 
           </div>

@@ -72,7 +72,23 @@ function Home() {
               rel="noreferrer"
               className="btn btn-hero"
             >
-              <FaFileAlt className="me-1" /> VIEW MY WORKS
+              <FaFileAlt className="me-1" />MY WORKS
+            </a>
+            <a
+              href="https://mahendrastore.onrender.com/inventory/testimonials/?_t=1796111934481"
+              target="_blank"
+              rel="noreferrer"
+              className="btn btn-hero"
+            >
+              <FaFileAlt className="me-1" /> REVIEWS
+            </a>
+            <a
+              href="https://mahendrastore.onrender.com/inventory/contact/?_t=1796111999568"
+              target="_blank"
+              rel="noreferrer"
+              className="btn btn-hero"
+            >
+              <FaFileAlt className="me-1" /> CONTACT ME
             </a>
             <a
               href="https://mahendrastore.onrender.com/link_store/?category=9&_t=1796100011022"
@@ -80,7 +96,7 @@ function Home() {
               rel="noreferrer"
               className="btn btn-hero"
             >
-              <FaFileAlt className="me-1" /> VIEW MY EXPERIENCE CERTIFICATE
+              <FaFileAlt className="me-1" /> REMAINING EXPERIENCE CERTIFICATE
             </a>
           </div>
         </div>
