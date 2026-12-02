@@ -31,7 +31,8 @@ function Home() {
               <a href="#about" onClick={() => go("about")} className={active === "about" ? "nav-link nav-green active" : "nav-link nav-green"}>About</a>
               <a href="#skills" onClick={() => go("skills")} className={active === "skills" ? "nav-link nav-green active" : "nav-link nav-green"}>Skills</a>
               <a href="#projects" onClick={() => go("projects")} className={active === "projects" ? "nav-link nav-green active" : "nav-link nav-green"}>Projects</a>
-              <a href="#experience" onClick={() => go("experience")} className={active === "experience" ? "nav-link nav-green active" : "nav-link nav-green"}>Experience</a>
+              <a href="https://mahendrastore.onrender.com/inventory/contact/?_t=1796199187549" target="_blank" rel="noopener noreferrer" className="nav-link nav-green">Contact</a>
+              <a href="https://mahendrastore.onrender.com/inventory/contact/?_t=https://mahendrastore.onrender.com/inventory/testimonials/?_t=1796199232797" target="_blank" rel="noopener noreferrer" className="nav-link nav-green">Reviews</a>
             </div>
           </div>
         </div>
